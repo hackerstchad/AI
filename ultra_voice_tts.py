@@ -18,13 +18,6 @@
 ║                                                                                  ║
 ╚══════════════════════════════════════════════════════════════════════════════════╝
 
-⚠️  AVERTISSEMENT : Cet outil est un simulateur éducatif de visualisation 3D.
-    Il ne peut pas "voir" l'utilisateur sans caméra active et explicite.
-    Si une caméra est utilisée, c'est uniquement avec le consentement de
-    l'utilisateur et à des fins pédagogiques. Aucune capture ni stockage
-    d'image réelle n'est effectué sans permission.
-"""
-
 import os
 import sys
 import time
